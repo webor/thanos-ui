@@ -70,7 +70,7 @@ export function PortfoliosPage() {
                                         <Badge variant="outline">{p.triggerEnum}</Badge>
                                     </TableCell>
                                     <TableCell className="text-right">
-                                        <Button size="sm" variant="outline">Open</Button>
+                                        <Button size="sm" variant="secondary">Open</Button>
                                     </TableCell>
                                 </TableRow>
                             ))}

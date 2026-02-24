@@ -60,10 +60,10 @@ export function DashboardPage() {
                                     <TableCell>
                                         <Badge variant="outline">{p.triggerMode}</Badge>
                                     </TableCell>
-                                    <TableCell>
+                                    <TableCell className="text-right">
                                         <Button
                                             size="sm"
-                                            variant="outline"
+                                            variant="secondary"
                                             onClick={() =>
                                                 navigate(`/rm/${rmId}/portfolio/${p.portfolioId}`)
                                             }

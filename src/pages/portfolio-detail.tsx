@@ -148,7 +148,7 @@ export function PortfolioDetailPage() {
 
                 <div className="flex items-center gap-2">
                     <Button
-                        variant="outline"
+                        variant="secondary"
                         disabled={!priceQ.data || driftM.isPending}
                         onClick={() => {
                             if (!priceQ.data) return
@@ -210,7 +210,7 @@ export function PortfolioDetailPage() {
                                             <Badge variant="outline">Primary: {drift.drift.status.primaryDriftCategory}</Badge>
                                         </>
                                     ) : (
-                                        <Badge variant="secondary">Within</Badge>
+                                        <Badge className="bg-green-800 text-white" variant="secondary">Within</Badge>
                                     )}
 
                                 </div>

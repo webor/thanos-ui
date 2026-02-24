@@ -22,9 +22,6 @@ export function AppShell() {
                             <NavLink to={`/rm/${rmId}/dashboard`} className={linkClass}>
                                 <LayoutDashboard className="h-4 w-4" /> Dashboard
                             </NavLink>
-                            <NavLink to={`/rm/${rmId}/portfolios`} className={linkClass}>
-                                <Briefcase className="h-4 w-4" /> Portfolios
-                            </NavLink>
                         </nav>
 
                         <div className="mt-4 border-t pt-3">
